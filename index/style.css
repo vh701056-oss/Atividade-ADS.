@@ -1,0 +1,68 @@
+img {
+  width: 180px;
+  border-radius: 50%;
+  border: 5px solid #06333b;   /* Borda azul */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Sombra suave */
+}
+
+
+/* Estilo geral da página */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #628f89;
+  margin: 380;
+  padding: 8;
+  line-height: 1.8;
+}
+
+/* Cabeçalho */
+header {
+  background-color: #628f89;
+  color: #06333b;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Título principal */
+h1 {
+  font-size: 3rem;
+  margin: 0;
+}
+
+/* Imagem de perfil */
+img {
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Seções */
+section {
+  padding: 20px;
+  margin: 10px auto;
+  max-width: 600px;
+  background-color: #06333b;
+  border-radius: 8px;
+}
+
+/* Listas */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+li {
+  margin: 5px 0;
+}
+
+/* Rodapé */
+footer {
+  background-color: #222;
+  color: #fff;
+  text-align: center;
+  padding: 10px;
+}
+h1, h2 {
+  border-bottom: 2px solid #072e35;
+  padding-bottom: 5px;
+  margin-bottom: 15px;
+}
